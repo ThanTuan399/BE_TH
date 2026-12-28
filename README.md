@@ -94,3 +94,10 @@ Chi tiết đầy đủ nằm trong file Excel và báo cáo; phải đối chi�
 ## 9. Prompt gợi ý cho cuộc chat mới
 
 > Hãy đọc README này để nắm toàn bộ bối cảnh bài tập lớn CSDL quản lý cây xanh. Giữ nguyên mô hình bốn bảng và logic quản lý từng cây. Tôi đang thao tác Microsoft Access; hãy hướng dẫn từng bước, xác nhận trạng thái thực tế trước khi nhập dữ liệu, và tiếp tục từ việc thử câu SQL INSERT CX001.
+
+## 10. Quy tắc lưu tiến độ liên tục giữa các chat
+
+GitHub là bộ nhớ ngoài của dự án. Sau mỗi mốc trao đổi có nội dung mới đáng kể, chủ động cập nhật README (trạng thái hiện tại) và nhật ký trong Tien_do (diễn biến, quyết định, lý do, code, lỗi, xác minh và bước tiếp theo), không đợi chat hết token. Giữ lịch sử và không tự đổi mô hình. Khi mở chat mới, đọc README và nhật ký liên quan trước khi tiếp tục. Chỉ xác nhận lưu khi GitHub trả kết quả thành công. Không thể tự lưu sau khi chat đã đóng.
+
+- [Nhật ký chuyển mô hình và bàn giao 28/12/2026](Tien_do/001_Chuyen_mo_hinh_va_ban_giao.md)
+- Mốc hiện tại không đổi: chờ xác nhận INSERT thử CX001; chưa có kết quả Access mới.
