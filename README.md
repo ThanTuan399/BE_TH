@@ -101,3 +101,7 @@ GitHub là bộ nhớ ngoài của dự án. Sau mỗi mốc trao đổi có n�
 
 - [Nhật ký chuyển mô hình và bàn giao 28/12/2026](Tien_do/001_Chuyen_mo_hinh_va_ban_giao.md)
 - Mốc hiện tại không đổi: chờ xác nhận INSERT thử CX001; chưa có kết quả Access mới.
+
+## 11. Mốc tiếp theo: nhập hàng loạt bằng VBA
+
+Người dùng yêu cầu nhập hàng loạt thay vì từng bản ghi. Đề xuất VBA + DAO.Database.Execute, kiểm tra PK bằng DCount trước INSERT VALUES (ưu tiên cách này thay SELECT không FROM có thể không tương thích Access), thứ tự KHU_VUC, LOAI_CAY, CAY_XANH, CHAM_SOC; module tổng có giao dịch và xử lý lỗi. Chưa chạy thử Access, chưa xác nhận INSERT CX001. Cần tải lại Du_lieu_import_Access.xlsx để lấy chính xác 30 bản ghi mẫu, và nếu có Database_BC.accdb hiện tại để đối chiếu. Không tự bịa dữ liệu còn thiếu, không tắt bảo mật toàn bộ. Chưa tạo module hoàn chỉnh.
