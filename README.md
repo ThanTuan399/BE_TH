@@ -122,6 +122,11 @@ Người dùng gửi BC_CSDL_hop_nhat(1).docx và Database_BC(1).accdb, yêu c�
 
 Người dùng báo chạy Tao_Access.ps1 nhưng không xuất hiện Database_CSDL_HoanChinh.accdb. Chưa biết nguyên nhân. Hướng dẫn mở PowerShell tại thư mục script và chạy powershell.exe -NoExit -ExecutionPolicy Bypass -File ".\Tao_Access.ps1" để giữ thông báo lỗi; chính sách chỉ áp dụng tiến trình này. Nếu không khắc phục được, đề xuất VBA trực tiếp trong Blank Database, giữ nguyên mô hình và dữ liệu báo cáo. Chưa tạo hoặc kiểm thử thành công file Access mới.
 
-## 12. Tiến độ mới nhất: thẩm định bản báo cáo hợp nhất (3)
+## 12. Mốc trước: thẩm định bản báo cáo hợp nhất (3)
 
 Đã đọc BC_CSDL_hop_nhat(3).docx; mô hình 4 bảng/17 trường và logic chuẩn hóa, dữ liệu, 10 SQL đúng theo giả thiết, kiểm thử lại bằng SQLite. Ảnh người dùng trước đó cho thấy Access đã có các bảng và query, chưa kiểm chứng đủ cấu hình thực tế. Báo cáo chưa sẵn sàng nộp: 19 vị trí chèn ảnh, mục lục/danh mục đều lưu trang 1, còn thiếu thông tin nhóm; cần đồng bộ MoTa, ảnh và kết quả Access, rà soát tham khảo. Không thiết kế lại CSDL. Xem [nhật ký thẩm định](Tien_do/002_Tham_dinh_bao_cao_hop_nhat_3.md) để tiếp tục.
+
+
+## 13. Báo cáo theo mẫu khoa ngày 28/12/2026
+
+Bản BC_CSDL_Theo_Mau.docx đã có ảnh Access, 20 bảng, 24 hình, mục lục và biên bản. Dùng bản này để tiếp tục. Còn thông tin nhóm, biên bản và ngày truy cập web cần điền theo thực tế. Xem [nhật ký chỉnh sửa](Tien_do/003_Can_chinh_bao_cao_theo_mau.md).
