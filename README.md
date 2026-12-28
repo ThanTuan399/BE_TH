@@ -105,3 +105,7 @@ GitHub là bộ nhớ ngoài của dự án. Sau mỗi mốc trao đổi có n�
 ## 11. Mốc tiếp theo: nhập hàng loạt bằng VBA
 
 Người dùng yêu cầu nhập hàng loạt thay vì từng bản ghi. Đề xuất VBA + DAO.Database.Execute, kiểm tra PK bằng DCount trước INSERT VALUES (ưu tiên cách này thay SELECT không FROM có thể không tương thích Access), thứ tự KHU_VUC, LOAI_CAY, CAY_XANH, CHAM_SOC; module tổng có giao dịch và xử lý lỗi. Chưa chạy thử Access, chưa xác nhận INSERT CX001. Cần tải lại Du_lieu_import_Access.xlsx để lấy chính xác 30 bản ghi mẫu, và nếu có Database_BC.accdb hiện tại để đối chiếu. Không tự bịa dữ liệu còn thiếu, không tắt bảo mật toàn bộ. Chưa tạo module hoàn chỉnh.
+
+### Điều chỉnh phạm vi nhập hàng loạt
+
+Người dùng xác nhận chỉ nhập hai bảng mới CAY_XANH (12 hồ sơ) và CHAM_SOC (8 bản ghi); giữ nguyên KHU_VUC và LOAI_CAY, không nhập lại hay sửa dữ liệu danh mục. Kiểm tra mã cha tồn tại, nhập cây trước chăm sóc, kiểm tra trùng PK và xử lý lỗi bằng giao dịch. Chờ file Excel hoặc báo cáo chứa dữ liệu chính xác; chưa triển khai module hoàn chỉnh. Điều chỉnh này thay thế phạm vi nhập bốn bảng ở mục 11.
