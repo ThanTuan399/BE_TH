@@ -117,3 +117,7 @@ Người dùng chuyển sang nhập thủ công hai bảng mới. Ảnh Access c
 ### Tạo Access mới từ báo cáo hợp nhất
 
 Người dùng gửi BC_CSDL_hop_nhat(1).docx và Database_BC(1).accdb, yêu cầu tạo mới toàn bộ thay nhập thủ công. Đã đọc bảng dữ liệu trong Word: 4 khu vực, 6 loài, 12 cây, 8 chăm sóc. Tạo script Tao_Access.ps1 dùng DAO COM trên Windows, tạo file mới, 3 FK, validation tình trạng, 30 dòng và 10 query lưu sẵn (không chạy query thay đổi dữ liệu). MoTa khu vực để Null vì bảng mẫu không có cột này. File Access cũ chỉ kiểm tra header ACE, chưa đọc nội dung. Script chưa chạy trên Windows/Access; chờ người dùng chạy và xác nhận. Không ghi đè file cũ.
+
+### PowerShell chưa tạo được Access
+
+Người dùng báo chạy Tao_Access.ps1 nhưng không xuất hiện Database_CSDL_HoanChinh.accdb. Chưa biết nguyên nhân. Hướng dẫn mở PowerShell tại thư mục script và chạy powershell.exe -NoExit -ExecutionPolicy Bypass -File ".\Tao_Access.ps1" để giữ thông báo lỗi; chính sách chỉ áp dụng tiến trình này. Nếu không khắc phục được, đề xuất VBA trực tiếp trong Blank Database, giữ nguyên mô hình và dữ liệu báo cáo. Chưa tạo hoặc kiểm thử thành công file Access mới.
