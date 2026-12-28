@@ -113,3 +113,7 @@ Người dùng xác nhận chỉ nhập hai bảng mới CAY_XANH (12 hồ sơ) 
 ### Mốc nhập thủ công
 
 Người dùng chuyển sang nhập thủ công hai bảng mới. Ảnh Access cho thấy CX001 đang nhập dở, ViTriMoTa trống và Access báo bắt buộc nhập trường này. Ràng buộc Required hoạt động đúng; giữ nguyên thiết kế, nhập 'Bờ bắc, cây số 1', ngày 10/03/2020, trạng thái Bình thường rồi lưu. Chưa xác nhận lưu thành công. Cần file dữ liệu mẫu hoặc báo cáo để khôi phục các bản ghi còn lại.
+
+### Tạo Access mới từ báo cáo hợp nhất
+
+Người dùng gửi BC_CSDL_hop_nhat(1).docx và Database_BC(1).accdb, yêu cầu tạo mới toàn bộ thay nhập thủ công. Đã đọc bảng dữ liệu trong Word: 4 khu vực, 6 loài, 12 cây, 8 chăm sóc. Tạo script Tao_Access.ps1 dùng DAO COM trên Windows, tạo file mới, 3 FK, validation tình trạng, 30 dòng và 10 query lưu sẵn (không chạy query thay đổi dữ liệu). MoTa khu vực để Null vì bảng mẫu không có cột này. File Access cũ chỉ kiểm tra header ACE, chưa đọc nội dung. Script chưa chạy trên Windows/Access; chờ người dùng chạy và xác nhận. Không ghi đè file cũ.
