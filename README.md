@@ -109,3 +109,7 @@ Người dùng yêu cầu nhập hàng loạt thay vì từng bản ghi. Đề x
 ### Điều chỉnh phạm vi nhập hàng loạt
 
 Người dùng xác nhận chỉ nhập hai bảng mới CAY_XANH (12 hồ sơ) và CHAM_SOC (8 bản ghi); giữ nguyên KHU_VUC và LOAI_CAY, không nhập lại hay sửa dữ liệu danh mục. Kiểm tra mã cha tồn tại, nhập cây trước chăm sóc, kiểm tra trùng PK và xử lý lỗi bằng giao dịch. Chờ file Excel hoặc báo cáo chứa dữ liệu chính xác; chưa triển khai module hoàn chỉnh. Điều chỉnh này thay thế phạm vi nhập bốn bảng ở mục 11.
+
+### Mốc nhập thủ công
+
+Người dùng chuyển sang nhập thủ công hai bảng mới. Ảnh Access cho thấy CX001 đang nhập dở, ViTriMoTa trống và Access báo bắt buộc nhập trường này. Ràng buộc Required hoạt động đúng; giữ nguyên thiết kế, nhập 'Bờ bắc, cây số 1', ngày 10/03/2020, trạng thái Bình thường rồi lưu. Chưa xác nhận lưu thành công. Cần file dữ liệu mẫu hoặc báo cáo để khôi phục các bản ghi còn lại.
