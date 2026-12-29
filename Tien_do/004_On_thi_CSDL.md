@@ -7,3 +7,5 @@
 - Nếu tiếp tục ôn, giữ cách viết ngắn theo bài thi, vẽ sơ đồ ngay dưới câu và gạch chân thuộc tính khóa chính. Phân biệt NgayTra theo từng sách trên phiếu với NgayMuon của cả phiếu.
 
 Bản mới De_bai_va_loi_giai_3_de_CSDL.docx đã bổ sung đề bài ngay dưới tiêu đề từng câu trước lời giải. Mô tả ER được rút gọn. Giữ 9 trang, 3 hình, 12 câu SQL và bỏ lý thuyết.
+
+Đã duyệt mẫu in đen trắng. Bản in On_thi_CSDL_3_de_ban_in.docx gộp 3 đề trong 4 trang A4, đủ 12 câu SQL và 9 sơ đồ cho 9 câu thực hành. ER của câu chuẩn hóa minh họa cách liên kết sau tách, suy ra từ khóa. Giữ bản dài để đối chiếu.
