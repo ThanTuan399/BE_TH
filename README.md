@@ -45,3 +45,6 @@ Người học báo nhấn mở bộ cài không thấy phản hồi. Video ng�
 
 ### Làm rõ triệu chứng
 Người học xác nhận khi mở bộ cài cửa sổ bật chớp nhoáng rồi tắt, không đọc được lỗi. Chưa xác định nguyên nhân. Bước tiếp: tìm nhật ký dd_bootstrapper hoặc dd_client mới nhất trong %TEMP% và xem thông báo lỗi; không xóa Installer vì còn SSMS. Chưa có log và chưa cài thành công.
+
+### Kết quả tìm log
+Ảnh cho thấy tìm dd_bootstrapper trong Temp trả về 0 kết quả; không kết luận chưa có log ở vị trí khác. Tiếp tục tìm dd_client hoặc dd_setup và gửi kết quả. Chưa xác định nguyên nhân bộ cài chớp rồi tắt.
