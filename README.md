@@ -63,3 +63,6 @@ Người học xác nhận đã restart nhưng bộ cài VS Community 2022 vẫn
 
 ### Reliability Monitor
 Ảnh ngày 01/01/2027 chỉ thấy informational events, các mục gỡ thành phần trước đó; chưa thấy lỗi cụ thể bộ cài 2022. Chưa kết luận không có lỗi vì dữ liệu có thể chưa cập nhật. Bước tiếp: Event Viewer > Windows Logs > Application, tìm Error đúng thời điểm mở bộ cài, xem General; không xóa hoặc sửa dữ liệu.
+
+### Mục tiêu và phân tích cài VS 2022
+Người học cần VS2022 để luyện đúng môi trường thi tại trường. Từng dùng/cài VS2026 nhưng chưa chứng minh nó hoạt động đầy đủ; không thể suy ra VS2022 không tương thích máy. Đính chính: hai phiên bản lớn có thể cài song song; việc gỡ VS2026 không phải điều kiện bắt buộc. File bootstrapper quan sát có file version 17.14, chưa xác nhận Product version/channel. Không có lỗi mới trong Reliability Monitor; cần kiểm tra Event Viewer cùng thời điểm hoặc tab Available của Installer và bằng chứng Product version. Không xóa Installer chung với SSMS, không thay chính sách hay tắt bảo mật.
