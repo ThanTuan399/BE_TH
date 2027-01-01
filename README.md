@@ -57,3 +57,6 @@ Người học xác nhận khi mở bộ cài cửa sổ bật chớp nhoáng r�
 
 ### Nghi tiến trình cài đặt bị kẹt
 Người học hỏi liệu ứng dụng hoặc tiến trình còn chạy chặn khởi động bộ cài. Trước đó từng có thông báo installer khác đang chạy, nhưng chưa chứng minh nguyên nhân hiện tại. Hướng dẫn kiểm tra một phiên installer; lưu công việc, khởi động lại Windows nếu không có cài đặt đang chạy và thử bộ cài 2022 một lần, quan sát kết quả. Chưa xác nhận đã khởi động lại hay sửa được.
+
+### Sau khi khởi động lại
+Người học xác nhận đã restart nhưng bộ cài VS Community 2022 vẫn chớp lên rồi tắt. Nguyên nhân chưa xác định. Hướng dẫn dùng Reliability Monitor (perfmon /rel) xem lỗi gần giờ thử, hoặc kiểm tra Available của Visual Studio Installer; không xóa Installer/SSMS. Chưa có kết quả chẩn đoán mới.
