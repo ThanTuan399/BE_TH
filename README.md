@@ -69,3 +69,6 @@ Người học cần VS2022 để luyện đúng môi trường thi tại trư�
 
 ### Ảnh tab Available
 Ảnh tab Available chỉ hiển thị các bản Visual Studio 2026 Stable và Insiders trong vùng quan sát; không thấy Community 2022. Installer mở được; chưa kết luận nguyên nhân bộ cài 2022 tắt. Bước tiếp: đóng Installer nếu không có thao tác đang chạy, chạy bootstrapper 2022 qua PowerShell Start-Process -Wait -PassThru để thu mã thoát, không coi mã 0 là đã cài; chờ kết quả người học. Giữ SSMS.
+
+### Lỗi đường dẫn Installer
+Ảnh khi thử cài VS2022 hiện Visual Studio Installer: “The filename, directory name, or volume label syntax is incorrect.” Chưa biết chính xác đường dẫn gây lỗi hay cách người dùng khởi chạy. Hướng dẫn sao chép bootstrapper mới sang C:\VS2022Setup\vs2022.exe và chạy một lần; nếu vẫn lỗi kiểm tra TEMP/TMP và đường dẫn cài đặt, không thay đổi chưa có bằng chứng. Chưa xác nhận sửa được.
