@@ -33,3 +33,6 @@ Người học muốn gỡ môi trường hiện tại và cài lại theo hư�
 
 ### Bắt đầu cài Visual Studio 2022
 Người học báo đã gỡ xong. Chưa xác minh độc lập tình trạng từng bản; chưa cài VS 2022. Hướng dẫn tải Visual Studio Community 2022 từ trang Microsoft Older Downloads, chọn ASP.NET and web development, kiểm tra .NET Framework 4.8 targeting/developer pack và SQL Server Express LocalDB. Giữ SSMS và VS Code. Chờ xác nhận cài xong và kiểm tra mẫu dự án, LocalDB.
+
+### Tải VS 2022
+Người học gặp trang hoàn thiện hồ sơ Microsoft khi dùng liên kết Older Downloads; ảnh phần 2022 liệt kê Professional/Enterprise, không thấy Community. Hướng dẫn thử bootstrapper Community 2022 chính thức qua tài liệu Microsoft, kiểm tra Installer hiển thị 2022 trước cài. Chưa xác nhận tải hoặc cài thành công. Không ghi thông tin tài khoản cá nhân vào kho công khai.
