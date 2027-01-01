@@ -48,3 +48,6 @@ Người học xác nhận khi mở bộ cài cửa sổ bật chớp nhoáng r�
 
 ### Kết quả tìm log
 Ảnh cho thấy tìm dd_bootstrapper trong Temp trả về 0 kết quả; không kết luận chưa có log ở vị trí khác. Tiếp tục tìm dd_client hoặc dd_setup và gửi kết quả. Chưa xác định nguyên nhân bộ cài chớp rồi tắt.
+
+### Phân tích nhật ký được gửi
+Đã đọc dd_setup_20270101170457.log: ghi quá trình gỡ các thành phần Visual Studio Insiders 18, kết thúc 17:09:57 với Completed uninstall. Nhật ký trước lần thử mở VS2022 khoảng 17:34, do đó không cho biết nguyên nhân cửa sổ bộ cài mới tắt. Cần tìm log dd_client/dd_setup mới nhất gần lần mở hoặc kiểm tra trong Visual Studio Installer tab Available. Không lưu nhật ký thô (có dữ liệu máy) vào kho công khai.
