@@ -23,3 +23,7 @@ Người học muốn tự thực hành, được hướng dẫn chi tiết từ
 Gửi AI: “Hãy đọc README và các nhật ký học mới nhất tại https://github.com/ThanTuan399/BE_TH; hướng dẫn mình tiếp từ trạng thái đã xác nhận, không tự đánh dấu hoàn thành. Sau mỗi mốc hãy cập nhật Git nếu có quyền và báo rõ kết quả lưu.”
 
 Khi AI không truy cập được kho riêng tư hoặc không có quyền ghi, người học cần cung cấp nội dung/file mới nhất hoặc tự commit phần tóm tắt AI soạn. Không bảo đảm tự đồng bộ giữa các AI hay sau khi cuộc chat kết thúc.
+
+## Cập nhật môi trường 01/01/2027
+
+Người học muốn gỡ môi trường hiện tại và cài lại theo hướng dẫn VS 2022, giữ VS Code. Ảnh Installed apps cho thấy Visual Studio Community 2026, 2026 Insiders, Visual Studio Installer, VS Code và .NET SDK 10.0.301, 10.0.400, 11.0.100 (from Visual Studio). Chưa xác nhận đã gỡ phần nào. Hướng dẫn gỡ hai bản Visual Studio 2026 bằng Installer, giữ VS Code và Installer; chưa cần gỡ các SDK do có thể dùng cho dự án khác. Chưa xác nhận LocalDB hay cài VS2022. Tiếp tục sau khi người học báo kết quả.
