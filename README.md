@@ -36,3 +36,6 @@ Người học báo đã gỡ xong. Chưa xác minh độc lập tình trạng t
 
 ### Tải VS 2022
 Người học gặp trang hoàn thiện hồ sơ Microsoft khi dùng liên kết Older Downloads; ảnh phần 2022 liệt kê Professional/Enterprise, không thấy Community. Hướng dẫn thử bootstrapper Community 2022 chính thức qua tài liệu Microsoft, kiểm tra Installer hiển thị 2022 trước cài. Chưa xác nhận tải hoặc cài thành công. Không ghi thông tin tài khoản cá nhân vào kho công khai.
+
+### Prompt dành cho AI tiếp theo
+Xem [PROMPT_CHO_AI.md](PROMPT_CHO_AI.md): hướng dẫn đọc tiến độ, dạy từng bước, kiểm tra thực tế và cập nhật Git. Trạng thái mới nhất vẫn lấy theo README và nhật ký, không theo snapshot cũ trong prompt.
