@@ -54,3 +54,6 @@ Người học xác nhận khi mở bộ cài cửa sổ bật chớp nhoáng r�
 
 ### Không tìm thấy dd_client
 Ảnh tìm dd_client trong Temp trả về 0 kết quả. Chưa xác định lỗi bootstrapper. Tiếp theo kiểm tra Visual Studio Installer tab Available hoặc Installed xem Community 2022 có được nhận diện; không xóa Installer vì SSMS dùng chung.
+
+### Nghi tiến trình cài đặt bị kẹt
+Người học hỏi liệu ứng dụng hoặc tiến trình còn chạy chặn khởi động bộ cài. Trước đó từng có thông báo installer khác đang chạy, nhưng chưa chứng minh nguyên nhân hiện tại. Hướng dẫn kiểm tra một phiên installer; lưu công việc, khởi động lại Windows nếu không có cài đặt đang chạy và thử bộ cài 2022 một lần, quan sát kết quả. Chưa xác nhận đã khởi động lại hay sửa được.
