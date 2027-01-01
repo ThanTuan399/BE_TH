@@ -42,3 +42,6 @@ Xem [PROMPT_CHO_AI.md](PROMPT_CHO_AI.md): hướng dẫn đọc tiến độ, d�
 
 ### Mở bộ cài VS 2022
 Người học báo nhấn mở bộ cài không thấy phản hồi. Video ngắn cho thấy tệp vs_Community (1), Microsoft, file version 17.14.38010.16, Explorer còn hiển thị, không thấy lỗi trong các khung hình; không đủ kết luận nguyên nhân hoặc hoạt động sau video. Hướng dẫn thử một lần bằng chuột phải Run as administrator, chờ, kiểm tra Installer và báo trạng thái; chưa xác nhận cài đặt thành công.
+
+### Làm rõ triệu chứng
+Người học xác nhận khi mở bộ cài cửa sổ bật chớp nhoáng rồi tắt, không đọc được lỗi. Chưa xác định nguyên nhân. Bước tiếp: tìm nhật ký dd_bootstrapper hoặc dd_client mới nhất trong %TEMP% và xem thông báo lỗi; không xóa Installer vì còn SSMS. Chưa có log và chưa cài thành công.
