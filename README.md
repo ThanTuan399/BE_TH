@@ -66,3 +66,6 @@ Người học xác nhận đã restart nhưng bộ cài VS Community 2022 vẫn
 
 ### Mục tiêu và phân tích cài VS 2022
 Người học cần VS2022 để luyện đúng môi trường thi tại trường. Từng dùng/cài VS2026 nhưng chưa chứng minh nó hoạt động đầy đủ; không thể suy ra VS2022 không tương thích máy. Đính chính: hai phiên bản lớn có thể cài song song; việc gỡ VS2026 không phải điều kiện bắt buộc. File bootstrapper quan sát có file version 17.14, chưa xác nhận Product version/channel. Không có lỗi mới trong Reliability Monitor; cần kiểm tra Event Viewer cùng thời điểm hoặc tab Available của Installer và bằng chứng Product version. Không xóa Installer chung với SSMS, không thay chính sách hay tắt bảo mật.
+
+### Ảnh tab Available
+Ảnh tab Available chỉ hiển thị các bản Visual Studio 2026 Stable và Insiders trong vùng quan sát; không thấy Community 2022. Installer mở được; chưa kết luận nguyên nhân bộ cài 2022 tắt. Bước tiếp: đóng Installer nếu không có thao tác đang chạy, chạy bootstrapper 2022 qua PowerShell Start-Process -Wait -PassThru để thu mã thoát, không coi mã 0 là đã cài; chờ kết quả người học. Giữ SSMS.
