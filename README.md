@@ -27,3 +27,6 @@ Khi AI không truy cập được kho riêng tư hoặc không có quyền ghi, 
 ## Cập nhật môi trường 01/01/2027
 
 Người học muốn gỡ môi trường hiện tại và cài lại theo hướng dẫn VS 2022, giữ VS Code. Ảnh Installed apps cho thấy Visual Studio Community 2026, 2026 Insiders, Visual Studio Installer, VS Code và .NET SDK 10.0.301, 10.0.400, 11.0.100 (from Visual Studio). Chưa xác nhận đã gỡ phần nào. Hướng dẫn gỡ hai bản Visual Studio 2026 bằng Installer, giữ VS Code và Installer; chưa cần gỡ các SDK do có thể dùng cho dự án khác. Chưa xác nhận LocalDB hay cài VS2022. Tiếp tục sau khi người học báo kết quả.
+
+### Vướng mắc Visual Studio Installer
+Ảnh cho thấy thông báo “Cannot start another instance of the installer while this instance is running”, Visual Studio 2026 Insiders có trạng thái Setup paused; SSMS 22 xuất hiện trong Installer. Chưa xác nhận bản Community thường đã gỡ hoặc quá trình đang chạy là cài hay gỡ. Hướng dẫn đóng thông báo, chỉ dùng một cửa sổ Installer, kiểm tra hoạt động trước khi tiếp tục; giữ SSMS. Chưa xác nhận đã xử lý.
