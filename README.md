@@ -39,3 +39,6 @@ Người học gặp trang hoàn thiện hồ sơ Microsoft khi dùng liên kế
 
 ### Prompt dành cho AI tiếp theo
 Xem [PROMPT_CHO_AI.md](PROMPT_CHO_AI.md): hướng dẫn đọc tiến độ, dạy từng bước, kiểm tra thực tế và cập nhật Git. Trạng thái mới nhất vẫn lấy theo README và nhật ký, không theo snapshot cũ trong prompt.
+
+### Mở bộ cài VS 2022
+Người học báo nhấn mở bộ cài không thấy phản hồi. Video ngắn cho thấy tệp vs_Community (1), Microsoft, file version 17.14.38010.16, Explorer còn hiển thị, không thấy lỗi trong các khung hình; không đủ kết luận nguyên nhân hoặc hoạt động sau video. Hướng dẫn thử một lần bằng chuột phải Run as administrator, chờ, kiểm tra Installer và báo trạng thái; chưa xác nhận cài đặt thành công.
