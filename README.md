@@ -30,3 +30,6 @@ Người học muốn gỡ môi trường hiện tại và cài lại theo hư�
 
 ### Vướng mắc Visual Studio Installer
 Ảnh cho thấy thông báo “Cannot start another instance of the installer while this instance is running”, Visual Studio 2026 Insiders có trạng thái Setup paused; SSMS 22 xuất hiện trong Installer. Chưa xác nhận bản Community thường đã gỡ hoặc quá trình đang chạy là cài hay gỡ. Hướng dẫn đóng thông báo, chỉ dùng một cửa sổ Installer, kiểm tra hoạt động trước khi tiếp tục; giữ SSMS. Chưa xác nhận đã xử lý.
+
+### Bắt đầu cài Visual Studio 2022
+Người học báo đã gỡ xong. Chưa xác minh độc lập tình trạng từng bản; chưa cài VS 2022. Hướng dẫn tải Visual Studio Community 2022 từ trang Microsoft Older Downloads, chọn ASP.NET and web development, kiểm tra .NET Framework 4.8 targeting/developer pack và SQL Server Express LocalDB. Giữ SSMS và VS Code. Chờ xác nhận cài xong và kiểm tra mẫu dự án, LocalDB.
