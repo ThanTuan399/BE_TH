@@ -60,3 +60,6 @@ Người học hỏi liệu ứng dụng hoặc tiến trình còn chạy chặn
 
 ### Sau khi khởi động lại
 Người học xác nhận đã restart nhưng bộ cài VS Community 2022 vẫn chớp lên rồi tắt. Nguyên nhân chưa xác định. Hướng dẫn dùng Reliability Monitor (perfmon /rel) xem lỗi gần giờ thử, hoặc kiểm tra Available của Visual Studio Installer; không xóa Installer/SSMS. Chưa có kết quả chẩn đoán mới.
+
+### Reliability Monitor
+Ảnh ngày 01/01/2027 chỉ thấy informational events, các mục gỡ thành phần trước đó; chưa thấy lỗi cụ thể bộ cài 2022. Chưa kết luận không có lỗi vì dữ liệu có thể chưa cập nhật. Bước tiếp: Event Viewer > Windows Logs > Application, tìm Error đúng thời điểm mở bộ cài, xem General; không xóa hoặc sửa dữ liệu.
