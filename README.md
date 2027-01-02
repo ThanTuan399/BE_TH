@@ -1,6 +1,6 @@
 # Học thực hành Phát triển ứng dụng Web 2
 
-Cập nhật: 01/01/2027. Kho này dùng làm điểm bàn giao giữa các cuộc trò chuyện và mô hình AI. Chỉ khẳng định đã hoàn thành khi người học xác nhận.
+Cập nhật: 02/01/2027. Kho này dùng làm điểm bàn giao giữa các cuộc trò chuyện và mô hình AI. Chỉ khẳng định đã hoàn thành khi người học xác nhận.
 
 ## Mục tiêu và cách hướng dẫn
 Người học muốn tự thực hành, được hướng dẫn chi tiết từng thao tác, giải thích dễ hiểu, kiểm tra từng mốc và xử lý lỗi. Cuối mỗi lần trao đổi có thay đổi, cập nhật trạng thái, lỗi, kết quả, bước tiếp theo vào kho nếu có quyền ghi; nêu rõ nếu không lưu được. Không giả định máy của người học giống máy trợ lý. Không lưu mật khẩu, dữ liệu riêng tư hoặc toàn bộ trò chuyện nhạy cảm; kho đang công khai.
@@ -12,9 +12,8 @@ Người học muốn tự thực hành, được hướng dẫn chi tiết từ
 - Huong_dan_thuc_hanh_Quan_ly_Thiet_bi_VS2022_LocalDB.docx: bài tương tự QLTHIETBI, giả định VS2022, .NET Framework 4.8, Web Forms, LocalDB; mới hướng dẫn tạo CSDL, phần danh sách/sửa là bước tiếp theo. Không coi các giả định đã được xác nhận trên máy người học.
 
 ## Trạng thái
-- Đã đọc tài liệu, chưa xác nhận người học cài Visual Studio 2022, workload ASP.NET, .NET Framework 4.8 Developer Pack hoặc LocalDB.
-- Chưa xác nhận mã sinh viên/tên, chọn đề bắt đầu hay bất kỳ thao tác nào trên máy.
-- Đề xuất bắt đầu đề 03 (MONHOC) rồi luyện chuyển sang VATTU và THIETBI. Người học có thể chọn khác.
+- Ngày 02/01/2027 người học xác nhận đã cài VS 2022 và SQL 2022. Chưa kiểm tra LocalDB hoặc mẫu Web Forms. Các lỗi cài bên dưới là lịch sử.
+- Bắt đầu đề 03, Câu 1. Đã trích đề trong chat và hướng dẫn tạo project C# ASP.NET Web Application (.NET Framework 4.8), Empty + Web Forms, tên kết thúc 03. Chờ xác nhận có Web.config và App_Data rồi tạo QLMONHOC.mdf.
 - Lộ trình: (1) kiểm tra môi trường; (2) tạo project Web Forms; (3) tạo MDF và bảng + 2 bản ghi; (4) connectionStrings; (5) GridView danh sách; (6) trang sửa, SELECT và UPDATE tham số hóa; (7) chạy thử sửa và kiểm tra dữ liệu; (8) luyện VATTU; (9) tự làm trong 60 phút.
 - Lưu ý namespace C# có thể khác tên project bắt đầu bằng số; dùng namespace thực tế Visual Studio tự tạo. Giữ directive trang do VS tạo khi dán markup. Kết nối LocalDB dựa trên |DataDirectory| và kiểm tra cấu hình thực tế; tránh hai bản MDF khác nhau do sao chép.
 - Chưa có mã dự án hoặc chức năng đã kiểm thử trên Windows.
@@ -72,3 +71,5 @@ Người học cần VS2022 để luyện đúng môi trường thi tại trư�
 
 ### Lỗi đường dẫn Installer
 Ảnh khi thử cài VS2022 hiện Visual Studio Installer: “The filename, directory name, or volume label syntax is incorrect.” Chưa biết chính xác đường dẫn gây lỗi hay cách người dùng khởi chạy. Hướng dẫn sao chép bootstrapper mới sang C:\VS2022Setup\vs2022.exe và chạy một lần; nếu vẫn lỗi kiểm tra TEMP/TMP và đường dẫn cài đặt, không thay đổi chưa có bằng chứng. Chưa xác nhận sửa được.
+
+### 02/01/2027 — Đã cài VS 2022 và SQL 2022 theo xác nhận của người học. Tiếp tục Câu 1 đề 03 theo mục Trạng thái.
